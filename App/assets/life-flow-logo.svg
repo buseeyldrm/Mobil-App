@@ -1,0 +1,44 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gradient Definition -->
+  <defs>
+    <linearGradient id="lifeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#007AFF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00BFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34C759;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00BFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34C759;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- LIFE Text -->
+  <text x="10" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="url(#lifeGradient)">
+    LIFE
+  </text>
+  
+  <!-- FLOW Text with Flow Lines -->
+  <text x="80" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="url(#flowGradient)">
+    FLOW
+  </text>
+  
+  <!-- Flow Lines -->
+  <path d="M 85 40 Q 95 35 105 40 Q 115 45 125 40 Q 135 35 145 40" 
+        stroke="url(#flowGradient)" 
+        stroke-width="2" 
+        fill="none" 
+        stroke-linecap="round"/>
+  
+  <!-- Flow Dots -->
+  <circle cx="95" cy="37" r="2" fill="#00BFFF"/>
+  <circle cx="105" cy="43" r="2" fill="#34C759"/>
+  <circle cx="115" cy="37" r="2" fill="#00BFFF"/>
+  <circle cx="125" cy="43" r="2" fill="#34C759"/>
+  <circle cx="135" cy="37" r="2" fill="#00BFFF"/>
+  
+  <!-- Life Symbol (Heart/Leaf) -->
+  <path d="M 15 15 Q 15 5 25 5 Q 35 5 35 15 Q 35 25 25 35 Q 15 25 15 15 Z" 
+        fill="url(#lifeGradient)" 
+        opacity="0.3"/>
+</svg>

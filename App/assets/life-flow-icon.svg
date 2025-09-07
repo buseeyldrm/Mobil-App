@@ -1,0 +1,47 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gradient Definition -->
+  <defs>
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#007AFF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00BFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34C759;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="backgroundGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#F8F9FA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E9ECEF;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="60" cy="60" r="55" fill="url(#backgroundGradient)" stroke="url(#iconGradient)" stroke-width="3"/>
+  
+  <!-- Life Symbol (Stylized L) -->
+  <path d="M 35 35 L 35 75 L 50 75 L 50 50 L 65 50 L 65 35 Z" 
+        fill="url(#iconGradient)" 
+        opacity="0.8"/>
+  
+  <!-- Flow Lines -->
+  <path d="M 70 40 Q 80 35 90 40 Q 100 45 110 40" 
+        stroke="url(#iconGradient)" 
+        stroke-width="3" 
+        fill="none" 
+        stroke-linecap="round"/>
+  
+  <path d="M 70 50 Q 80 45 90 50 Q 100 55 110 50" 
+        stroke="url(#iconGradient)" 
+        stroke-width="3" 
+        fill="none" 
+        stroke-linecap="round"/>
+  
+  <path d="M 70 60 Q 80 55 90 60 Q 100 65 110 60" 
+        stroke="url(#iconGradient)" 
+        stroke-width="3" 
+        fill="none" 
+        stroke-linecap="round"/>
+  
+  <!-- Flow Dots -->
+  <circle cx="80" cy="37" r="3" fill="#00BFFF"/>
+  <circle cx="90" cy="47" r="3" fill="#34C759"/>
+  <circle cx="100" cy="57" r="3" fill="#00BFFF"/>
+</svg>

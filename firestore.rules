@@ -1,0 +1,22 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // verificationCodes koleksiyonu için kurallar
+    match /verificationCodes/{document} {
+      // Herkes okuyabilir ve yazabilir (test için)
+      allow read, write: if true;
+    }
+    
+    // test koleksiyonu için kurallar
+    match /test/{document} {
+      // Herkes okuyabilir ve yazabilir (test için)
+      allow read, write: if true;
+    }
+    
+    // Diğer koleksiyonlar için varsayılan kural
+    match /{document=**} {
+      // Herkes okuyabilir ve yazabilir (test için)
+      allow read, write: if true;
+    }
+  }
+}

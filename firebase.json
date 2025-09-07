@@ -1,0 +1,6 @@
+{
+    "functions": {
+        "source": "App/firebase-functions",
+        "runtime": "nodejs18"
+    }
+}
